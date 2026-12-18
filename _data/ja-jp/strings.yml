@@ -161,5 +161,5 @@ search:
   theme: Theme
 selected_publications: selected publications
 new_publications: 新着論文
-site_description: A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
+site_description: "日立のDXエンジニアリング研究を紹介します。デジタルトランスフォーメーションを支えるソフトウェア工学の研究、技術、研究業績、採用情報を掲載しています。日立のソフトウェア工学研究は、日立グループが提供する信頼性の高い製品・サービスを通じて、社会の安全・安心を支えてきました。 デジタルトランスフォーメーション時代にふさわしい高度なソフトウェア開発の実現を目指しています。"
 tech: tech
